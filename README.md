@@ -6,29 +6,31 @@ A RESTful API for managing products with full CRUD functionality, built using No
 
 ## 🛠️ Tech Stack
 
-- Node.js  
-- Express.js  
-- MySQL  
-- Sequelize ORM  
-- Cloudinary (Image Upload)  
-- JWT (Authentication & Authorization)  
+- Node.js
+- Express.js
+- MySQL
+- Sequelize ORM
+- Cloudinary (Image Upload)
+- JWT (Authentication & Authorization)
 
 ---
 
 ## ✨ Features
 
-- CRUD operations for products  
-- Pagination & filtering  
-- Search functionality  
-- Image upload support (Cloudinary)  
-- Authentication & Authorization (JWT)  
-- Protected routes for create, update, delete  
-- Clean architecture (Controller → Service → Model)  
-- Centralized error handling  
+- CRUD operations for products
+- Pagination & filtering
+- Search functionality
+- Image upload support (Cloudinary)
+- Authentication & Authorization (JWT)
+- Protected routes for create, update, delete
+- Clean architecture (Controller → Service → Model)
+- Centralized error handling
 
 ---
 
 ## 📂 Folder Structure
+
+```
 src/
 ├── controllers/
 ├── services/
@@ -36,14 +38,16 @@ src/
 ├── routes/
 ├── middleware/
 ├── config/
+.env
+app.js
+```
 
 ---
 
 ## ⚙️ Setup Instructions
 
-## ⚙️ Setup Instructions
+1. Clone the repository
 
-1. Clone the repository  
 ```bash
 git clone https://github.com/prathmeshkholgade/Product-Management.git
 
@@ -74,3 +78,4 @@ DB_DIALECT=
 CLOUD_NAME=
 CLOUD_API_KEY=
 CLOUD_API_SECRET=
+```
