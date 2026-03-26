@@ -79,3 +79,15 @@ CLOUD_NAME=
 CLOUD_API_KEY=
 CLOUD_API_SECRET=
 ```
+```
+📡 API Endpoints
+🔓 Authentication Routes
+POST /auth/signup → Register user
+POST /auth/login → Login user
+
+🔒 Routes
+POST /product → Create product
+GET /product → Get all products (pagination, filter, search)
+PUT /product/:id → Update product
+DELETE /product/:id → Delete product
+```
